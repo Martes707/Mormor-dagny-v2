@@ -1,0 +1,50 @@
+    [        
+        {
+            "supplierId": 1,
+            "name": "Ullstorps Kvarn",
+            "phone": "0417-32333",
+            "email": "ullstropskvarn@mail.com",
+            "contact": "Hans Danielsson",
+            "address":{
+            "addressLine": "Kvarnbacken 5001",
+            "postalCode": "273 94",
+            "city": "Tomelilla"
+            }
+        },
+        {
+            "supplierId": 2,
+            "name": "Fridhems Gård",
+            "phone": "0417-32075",
+            "email": "fridhemsgard@mail.com",
+            "contact": "Tage Alfredsson",
+            "address":{
+            "addressLine": "Östra Ingelstad 4658",
+            "postalCode": "273 98",
+            "city": "Tomelilla"
+            }
+        },
+        {
+            "supplierId": 3,
+            "name": "Nisses Mejeri",
+            "phone": "0414-42068",
+            "email": "nissesmejeri@mail.com",
+            "contact": "Nils Albrektsson",
+            "address":{
+            "addressLine": "Simrislunds vägen 42",
+            "postalCode": "272 932",
+            "city": "Simrishamn"
+            }
+        },
+        {
+            "supplierId": 4,
+            "name": "Sjöbo Grossisten AB",
+            "phone": "0416-42821",
+            "email": "kentaklinten@mail.com",
+            "contact": "Kenneth Klint",
+            "address":{
+            "addressLine": "Anklam 4032",
+            "postalCode": "275 30",
+            "city": "Sjöbo"
+            }
+        }
+    ]

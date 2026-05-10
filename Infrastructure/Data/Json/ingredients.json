@@ -1,0 +1,68 @@
+[
+    {
+    "itemNumber": "AA-12345",
+    "supplierId": 1,
+    "name": "Vetemjöl",
+    "price": 14.35
+    },
+    {
+    "itemNumber": "AA-78942",
+    "supplierId": 1,
+    "name": "Vetemjöl Special",
+    "price": 17.40
+    },
+    {
+    "itemNumber": "AA-68762",
+    "supplierId": 1,
+    "name": "Rågmjöl",
+    "price": 16.25
+    },
+    {
+    "itemNumber": "AA-09832",
+    "supplierId": 2,
+    "name": "Vetemjöl",
+    "price": 12.95
+    },
+    {
+    "itemNumber": "ME-98213",
+    "supplierId": 2,
+    "name": "Mjölk",
+    "price": 21.35
+    },
+    {
+    "itemNumber": "ME-784123",
+    "supplierId": 3,
+    "name": "Mjölk",
+    "price": 14.50
+    },
+    {
+    "itemNumber": "ME-78942",
+    "supplierId": 3,
+    "name": "Smör",
+    "price": 142.45
+    },
+    {
+    "itemNumber": "AA-98731",
+    "supplierId": 4,
+    "name": "Vetemjöl Special",
+    "price": 19.90
+    },
+    {
+    "itemNumber": "BA-98712",
+    "supplierId": 4,
+    "name": "Salt",
+    "price": 17.90
+    },
+    {
+    "itemNumber": "BA-67841",
+    "supplierId": 4,
+    "name": "Socker",
+    "price": 13.35
+    },
+    {
+    "itemNumber": "AA-56732",
+    "supplierId": 4,
+    "name": "Kanel",
+    "price": 295.95
+    }
+]
